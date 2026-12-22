@@ -1,0 +1,4 @@
+sample_id,timestamp,sensor,value,threshold,status
+TEST-001,2026-01-01T08:00:00Z,pressure,42,60,open
+TEST-002,2026-01-01T09:00:00Z,voltage,abc,57,open
+TEST-003,2026-01-01T10:00:00Z,current,71,56,unknown
