@@ -1,0 +1,6 @@
+sample_id,sensor,value,test_result
+TEST-001,voltage,12,VALID
+TEST-002,current,,MISSING SAMPLE
+TEST-003,temperature,105,OUT OF RANGE
+TEST-004,voltage,-5,OUT OF RANGE
+TEST-005,current,75,VALID

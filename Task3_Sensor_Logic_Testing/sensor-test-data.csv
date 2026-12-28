@@ -1,0 +1,6 @@
+sample_id,sensor,value,threshold,status
+TEST-001,voltage,12,50,open
+TEST-002,current,,50,pending
+TEST-003,temperature,105,100,open
+TEST-004,voltage,-5,50,closed
+TEST-005,current,75,100,pending
